@@ -1,0 +1,43 @@
+# Secrets
+.env
+vault.json
+data/.secret
+
+# Generated assets
+data/
+*.mp4
+*.mp3
+*.wav
+*.png
+!static/favicon.png
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+_uvicorn*.log
+
+# ffmpeg binaries
+ffmpeg_bin/
+
+# Packaged build
+*.exe
